@@ -1,0 +1,27 @@
+# CN Region Properties for OnePlus Ace 6
+# Enables China carrier MCFG configuration in modem
+
+# Region identification - CRITICAL for signal
+ro.oplus.image.my_region.type=CN_all
+ro.vendor.oplus.regionmark=CN
+ro.vendor.oplus.radio.sar_regionmark=CN
+ro.oplus.pipeline.region=CN
+
+# Disable global region lock
+ro.oplus.radio.global_regionlock.enabled=false
+persist.sys.oplus.radio.globalregionlock=0,0
+
+# Critical radio/modem settings for CN carriers
+ro.vendor.oplus.radio.cn_nvbk=TRUE
+ro.vendor.oplus.radio.cn_ims_register=true
+ro.vendor.oplus.radio.cn_use_3gpp2=true
+ro.vendor.oplus.radio.carrier_detect_mode=1
+
+# 5G SA mode settings
+persist.sys.oplus.radio.default_sa=true
+ro.oplus.radio.auto_nr_mode=3
+ro.oplus.radio.auto_nr_mode_sub=3
+
+# Domestic settings
+ro.oplus.ltw.domestic=true
+ro.oplus.bpf.region.support=1

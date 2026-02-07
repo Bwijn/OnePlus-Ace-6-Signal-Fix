@@ -1,0 +1,7 @@
+# CN Signal Fix for OnePlus Ace 6 OxygenOS Port
+id=cn_signal_fix
+name=CN Signal Fix
+version=v1.0
+versionCode=1
+author=Claude
+description=Fixes missing mobile signal on OxygenOS port for OnePlus Ace 6 (China model) by injecting CN region properties
